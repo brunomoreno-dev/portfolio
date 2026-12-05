@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>15 prompts do Muse para pequenos negócios | brunomoreno.dev</title>
+<meta name="description" content="15 prompts prontos para usar o Muse, o agente de IA da Meta, no seu pequeno negócio: fornecedores, pedidos, agenda, cobrança e divulgação.">
+<meta property="og:title" content="15 prompts do Muse para o seu pequeno negócio">
+<meta property="og:description" content="Copie, cole e adapte. Com o que o Muse faz e o que ele não faz.">
+<meta property="og:image" content="https://www.brunomorenodev.com.br/img/og.jpg">
+<meta property="og:url" content="https://www.brunomorenodev.com.br/prompts-muse">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#0B1424">
+<link rel="canonical" href="https://www.brunomorenodev.com.br/prompts-muse">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/space-grotesk-700.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Space Grotesk";font-weight:400;font-display:swap;src:url(/assets/fonts/space-grotesk-400.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:500;font-display:swap;src:url(/assets/fonts/space-grotesk-500.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:600;font-display:swap;src:url(/assets/fonts/space-grotesk-600.woff2) format("woff2")}
+@font-face{font-family:"Space Grotesk";font-weight:700;font-display:swap;src:url(/assets/fonts/space-grotesk-700.woff2) format("woff2")}
+:root{--navy:#0B1424;--navy-2:#13203A;--navy-3:#1C2C4C;--mint:#3DDC97;--mint-ink:#0E7A4E;--amber:#B7791F;--paper:#F4F6F8;--mute:#A9B4C6;
+  --surface:#EEF1F5;--card:#FFFFFF;--text:#0B1424;--text-2:#4A5568;--line-2:#D9DEE6;color-scheme:light}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--surface:#0F1A2E;--card:#13203A;--text:#F4F6F8;--text-2:#A9B4C6;--line-2:#24345A;--mint-ink:#3DDC97;--amber:#F5B83D;color-scheme:dark}}
+:root[data-theme="dark"]{--surface:#0F1A2E;--card:#13203A;--text:#F4F6F8;--text-2:#A9B4C6;--line-2:#24345A;--mint-ink:#3DDC97;--amber:#F5B83D;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:"Space Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.6;color:var(--text);background:var(--surface);-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:860px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.hero{background:radial-gradient(800px 500px at 90% 0%,rgba(61,220,151,.16),transparent 60%),var(--navy);color:var(--paper);padding:calc(env(safe-area-inset-top,0px) + 22px) 0 56px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:44px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--paper);font-weight:600;font-size:18px;letter-spacing:-.02em}
+.mark{width:36px;height:36px;border-radius:10px;background:var(--navy-3);display:grid;place-items:center}
+.mark span{display:flex;align-items:baseline;gap:2px;font-weight:700;font-size:16px;letter-spacing:-.07em;padding-bottom:2px}
+.mark i{display:block;width:4px;height:5px;border-radius:1px;background:var(--mint)}
+.brand em{font-style:normal;color:var(--mint)}
+.top a.back{color:var(--mute);font-size:15px;text-decoration:none}
+.kicker{display:inline-block;font-size:14px;font-weight:600;color:var(--mint);margin-bottom:14px}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;letter-spacing:-.035em;margin:0 0 18px;max-width:18ch}
+h1 em{font-style:normal;color:var(--mint)}
+.lead{font-size:19px;color:#D5DCE6;max-width:60ch;margin:0}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px;font-size:15px;color:var(--mute)}
+.meta span{border:1px solid rgba(169,180,198,.25);border-radius:999px;padding:6px 12px}
+main{padding:36px 0 64px}
+.intro{background:var(--card);border:1px solid var(--line-2);border-radius:18px;padding:20px 22px;margin-bottom:28px;color:var(--text-2)}
+.intro b{color:var(--text)}
+.sig{background:var(--card);border:1px solid var(--line-2);border-radius:22px;padding:24px;margin-bottom:18px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 18px}
+.num{grid-row:span 3;width:52px;height:52px;border-radius:15px;background:var(--navy);color:var(--mint);display:grid;place-items:center;font-weight:700;font-size:24px}
+.sig h2{font-size:24px;line-height:1.15;letter-spacing:-.02em;margin:4px 0 6px}
+.sig p{margin:0 0 10px;color:var(--text-2)}
+.sig .step{grid-column:2;background:var(--surface);border-radius:14px;padding:14px 16px;margin-top:6px}
+.sig .step b{display:block;font-size:14px;color:var(--mint-ink);margin-bottom:2px}
+.sig label{grid-column:2;display:flex;align-items:center;gap:12px;margin-top:14px;font-weight:600;cursor:pointer;min-height:44px}
+.sig input{width:24px;height:24px;accent-color:#3DDC97;flex:none}
+.score{position:sticky;bottom:0;z-index:5;margin:28px calc(-1*max(5vw,16px)) 0;padding:10px max(5vw,16px) calc(10px + env(safe-area-inset-bottom,0px));background:var(--navy);color:var(--paper);display:flex;align-items:center;justify-content:space-between;gap:12px}
+.score>div{min-width:0}.score b{font-size:18px}.score span{color:var(--mute);font-size:14px;line-height:1.3;display:block}
+.score .btn{min-height:44px;padding:0 16px;font-size:15px;flex:none}
+h3{font-size:28px;letter-spacing:-.025em;line-height:1.1;margin:48px 0 14px}
+ol.plan{list-style:none;padding:0;margin:0;display:grid;gap:14px;counter-reset:s}
+ol.plan li{counter-increment:s;background:var(--card);border:1px solid var(--line-2);border-radius:18px;padding:18px 20px 18px 70px;position:relative;color:var(--text-2)}
+ol.plan li::before{content:counter(s);position:absolute;left:20px;top:18px;width:34px;height:34px;border-radius:50%;background:var(--mint);color:var(--navy);display:grid;place-items:center;font-weight:700}
+ol.plan li b{display:block;color:var(--text);font-size:19px}
+.does{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;margin-top:14px}
+.does div{background:var(--card);border:1px solid var(--line-2);border-radius:16px;padding:16px;font-weight:600}
+.does small{display:block;font-weight:400;color:var(--text-2);margin-top:4px}
+.cta{margin-top:48px;background:var(--navy);color:var(--paper);border-radius:24px;padding:30px 26px}
+.cta h3{margin:0 0 10px;color:var(--paper)}
+.cta p{color:#D5DCE6;margin:0 0 20px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;background:var(--mint);color:var(--navy);font-weight:700;font-size:17px;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--paper);border:1px solid rgba(169,180,198,.35);margin-left:8px}
+.cta small{display:block;margin-top:14px;color:var(--mute)}
+footer{padding:28px 0 calc(28px + env(safe-area-inset-bottom,0px));color:var(--text-2);font-size:15px;border-top:1px solid var(--line-2)}
+footer a{color:var(--mint-ink)}
+@media (max-width:600px){.sig{grid-template-columns:minmax(0,1fr)}.num{grid-row:auto}.sig .step,.sig label{grid-column:1}.btn.ghost{margin:10px 0 0}}
+
+.cat{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mint-ink);margin:40px 0 12px}
+.p{background:var(--card);border:1px solid var(--line-2);border-radius:20px;padding:20px 22px;margin-bottom:14px}
+.p h2{font-size:20px;line-height:1.2;letter-spacing:-.02em;margin:0 0 6px;display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.p h2 .n{color:var(--mint-ink);font-weight:700}
+.tag{font-size:12px;font-weight:700;border-radius:999px;padding:3px 9px;background:rgba(61,220,151,.16);color:var(--mint-ink);white-space:nowrap}
+.tag.s{background:var(--surface);color:var(--text-2)}
+.p p{margin:0 0 10px;color:var(--text-2);font-size:16px}
+.p pre{white-space:pre-wrap;word-wrap:break-word;margin:0;background:var(--surface);border-radius:14px;padding:14px 16px;font:15px/1.55 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--text)}
+.copy{margin-top:10px;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line-2);background:transparent;color:var(--text);font:600 15px "Space Grotesk",system-ui,sans-serif;cursor:pointer}
+.copy.ok{background:var(--mint);color:var(--navy);border-color:var(--mint)}
+.rules{display:grid;gap:10px;padding:0;list-style:none;margin:0}
+.rules li{background:var(--card);border:1px solid var(--line-2);border-radius:16px;padding:14px 16px;color:var(--text-2)}
+.rules li b{color:var(--text)}
+.code{margin-top:28px;background:var(--card);border:2px dashed var(--mint);border-radius:20px;padding:20px 22px}
+.code b.c{font-size:28px;letter-spacing:.18em;color:var(--mint-ink)}
+.code p{margin:6px 0 0;color:var(--text-2)}
+
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="/"><span class="mark" aria-hidden="true"><span>bm<i></i></span></span><span>brunomoreno<em>.dev</em></span></a>
+      <a class="back" href="/">Ver o site →</a>
+    </div>
+    <span class="kicker">Material gratuito · 7 dias com o Muse</span>
+    <h1>15 prompts do Muse para o seu <em>pequeno negócio</em></h1>
+    <p class="lead">Copie, cole e troque o que está entre [colchetes]. Feitos para quem tem loja, confeitaria, oficina, salão ou serviço e quer delegar o trabalho repetitivo para o agente de IA da Meta.</p>
+    <div class="meta"><span>15 prompts prontos</span><span>Para pequenos negócios</span><span>Sem cadastro</span></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="intro"><b>Como ler as etiquetas:</b> "Testado na série" são temas que eu testei de verdade nos 7 dias com o Muse e mostrei no Instagram. "Sugestão" são prompts montados a partir do que o Muse faz segundo a Meta (pesquisar na web, comparar, escrever, organizar agenda e lembretes). Funcionam como ponto de partida: confira sempre o resultado.</div>
+
+  <div class="code"><span class="kicker" style="margin:0">Bônus: 1 bilhão de tokens</span><br><b class="c">BOWBX5</b>
+    <p>Meu código de convite do Muse. Crie a conta e, em até 48 horas, vá em Configurações e resgate o código: você ganha 1 bilhão de tokens. O código tem limite de 30 usos. Se esgotar, qualquer amigo que já usa o Muse tem um código próprio pra te passar.</p>
+    <button class="copy" data-code="1">Copiar código</button></div>
+
+  <div class="cat">FORNECEDORES E COMPRAS</div><section class="p"><h2><span class="n">01</span>Comparar preço de um produto <span class="tag s">Sugestão</span></h2><p>Ele pesquisa na internet e organiza tudo numa tabela. Você decide e compra.</p><pre id="p1">Compare o preço de [produto, com marca e tamanho] em pelo menos 5 lojas online que entregam em [sua cidade]. Monte uma tabela com: loja, preço, frete, prazo de entrega e link. Destaque o menor custo total (preço + frete). Não compre nada, só me mostre a comparação.</pre><button class="copy" data-p="1">Copiar prompt</button></section><section class="p"><h2><span class="n">02</span>Achar fornecedores na sua região <span class="tag s">Sugestão</span></h2><p>Bom pra quem compra sempre no mesmo lugar e nunca comparou.</p><pre id="p2">Encontre 5 fornecedores atacadistas de [insumo] que atendem [sua cidade] e região. Para cada um, traga: nome, site ou rede social, telefone/WhatsApp se estiver público, pedido mínimo (se informado) e se faz entrega. Me diga a fonte de cada informação.</pre><button class="copy" data-p="2">Copiar prompt</button></section><section class="p"><h2><span class="n">03</span>Lista de compras da semana <span class="tag s">Sugestão</span></h2><p>Você passa o que tem, ele devolve o que falta.</p><pre id="p3">Tenho este estoque hoje: [cole a lista com quantidades]. Preciso ter no mínimo: [cole os mínimos]. Monte a lista de compras da semana com o que está abaixo do mínimo e quanto comprar de cada item.</pre><button class="copy" data-p="3">Copiar prompt</button></section><div class="cat">PEDIDOS E CLIENTES</div><section class="p"><h2><span class="n">04</span>Escolher como organizar pedidos de graça <span class="tag">Testado na série · Dia 2</span></h2><p>Foi o teste do Dia 2 da série. Ele comparou e acertou os dados.</p><pre id="p4">Meu negócio é [tipo de negócio] e recebo cerca de [número] pedidos por semana, a maioria pelo WhatsApp. Compare as formas gratuitas de organizar pedidos e clientes: WhatsApp Business, planilha e Trello. Faça uma tabela com custo, para que serve, onde trava e para quem é melhor. No fim, recomende uma combinação para o meu caso e cite as fontes.</pre><button class="copy" data-p="4">Copiar prompt</button></section><section class="p"><h2><span class="n">05</span>Mensagens prontas pro WhatsApp Business <span class="tag s">Sugestão</span></h2><p>Saudação, ausência e respostas rápidas no seu jeito de falar.</p><pre id="p5">Escreva para o meu WhatsApp Business, em tom [próximo e simpático / mais formal]: 1) uma mensagem de saudação, 2) uma mensagem de ausência para fora do horário [seu horário], 3) três respostas rápidas: preço, prazo de entrega e formas de pagamento. Máximo de 3 linhas cada. Meu negócio: [descreva em uma frase].</pre><button class="copy" data-p="5">Copiar prompt</button></section><section class="p"><h2><span class="n">06</span>Cobrança educada <span class="tag s">Sugestão</span></h2><p>Sem constrangimento e sem parecer robô.</p><pre id="p6">Escreva uma mensagem curta e educada para um cliente que está com um pagamento de R$ [valor] atrasado há [dias] dias, referente a [pedido/serviço]. Tom gentil, sem acusar, com a chave Pix [sua chave] e uma pergunta fácil de responder no final. Me dê duas versões: uma mais leve e uma mais firme.</pre><button class="copy" data-p="6">Copiar prompt</button></section><section class="p"><h2><span class="n">07</span>Modelo de planilha de pedidos <span class="tag s">Sugestão</span></h2><p>O primeiro passo antes de pensar em sistema.</p><pre id="p7">Crie um modelo de planilha de controle de pedidos para [tipo de negócio], com as colunas: data, cliente, telefone, pedido, valor, forma de pagamento, pago (sim/não), etapa (novo, em produção, pronto, entregue) e observação. Explique como usar filtros para ver só os pedidos não pagos e os de hoje.</pre><button class="copy" data-p="7">Copiar prompt</button></section><div class="cat">AGENDA E ROTINA</div><section class="p"><h2><span class="n">08</span>Organizar a semana <span class="tag">Tema testado na série · Dia 1</span></h2><p>Tema do Dia 1 da série: e-mail e agenda.</p><pre id="p8">Organize minha semana. Compromissos fixos: [liste]. Tarefas que preciso encaixar: [liste com o tempo de cada uma]. Monte a agenda dia a dia, deixe uma folga de 30 minutos por dia para imprevistos e me avise de qualquer conflito de horário antes de confirmar.</pre><button class="copy" data-p="8">Copiar prompt</button></section><section class="p"><h2><span class="n">09</span>Resumo do e-mail do dia <span class="tag">Tema testado na série · Dia 1</span></h2><p>Só funciona se você conectar o seu e-mail ao Muse. Leia as permissões antes.</p><pre id="p9">Leia os e-mails que chegaram desde ontem e me traga um resumo em tópicos: 1) pedidos ou mensagens de clientes, 2) boletos e cobranças com vencimento, 3) o que precisa de resposta hoje. Ignore promoções e newsletters. Não responda nem apague nada.</pre><button class="copy" data-p="9">Copiar prompt</button></section><section class="p"><h2><span class="n">10</span>Lembrete que se repete <span class="tag s">Sugestão</span></h2><p>Para a tarefa que sempre fica pra depois.</p><pre id="p10">Me lembre toda [dia da semana] às [hora] de [tarefa: conferir o estoque / pagar o fornecedor / fechar o caixa da semana]. Na mensagem do lembrete, inclua este checklist: [itens].</pre><button class="copy" data-p="10">Copiar prompt</button></section><div class="cat">DIVULGAÇÃO</div><section class="p"><h2><span class="n">11</span>Ideias de posts para 2 semanas <span class="tag s">Sugestão</span></h2><p>Ponto de partida. A sua voz e as suas fotos fazem a diferença.</p><pre id="p11">Sou [tipo de negócio] em [sua cidade]. Meu cliente típico é [descreva]. Me dê 10 ideias de posts para o Instagram para as próximas 2 semanas, cada uma com: formato (Reel, carrossel ou foto), o gancho da primeira frase e o objetivo (vender, mostrar bastidor ou tirar dúvida). Evite ideias genéricas.</pre><button class="copy" data-p="11">Copiar prompt</button></section><section class="p"><h2><span class="n">12</span>Legenda de uma promoção <span class="tag s">Sugestão</span></h2><p>Curta, direta e com chamada pro WhatsApp.</p><pre id="p12">Escreva a legenda de um post sobre [produto ou promoção], válida até [data]. Tom próximo, no máximo 80 palavras, com uma primeira frase que prenda, as condições claras e uma chamada para pedir pelo WhatsApp. Me dê 2 opções.</pre><button class="copy" data-p="12">Copiar prompt</button></section><div class="cat">GESTÃO E PLANEJAMENTO</div><section class="p"><h2><span class="n">13</span>Datas que vendem nos próximos 60 dias <span class="tag s">Sugestão</span></h2><p>Pra não descobrir a data comemorativa no dia.</p><pre id="p13">Liste as datas comemorativas e os períodos sazonais dos próximos 60 dias que fazem sentido para [tipo de negócio] no Brasil. Para cada uma, sugira uma ação simples e barata (post, combo, brinde ou condição especial) e quando eu devo começar a divulgar.</pre><button class="copy" data-p="13">Copiar prompt</button></section><section class="p"><h2><span class="n">14</span>Entender uma regra ou obrigação <span class="tag s">Sugestão</span></h2><p>Sempre peça fonte oficial e confira antes de agir.</p><pre id="p14">Explique em linguagem simples [o assunto: como virar MEI / o que muda na nota fiscal / uma regra da vigilância sanitária para o meu ramo]. Use apenas fontes oficiais (gov.br, Receita Federal, prefeitura ou Sebrae), cite os links e diga a data da informação. Termine com um checklist do que eu preciso fazer.</pre><button class="copy" data-p="14">Copiar prompt</button></section><section class="p"><h2><span class="n">15</span>Calcular o preço de um produto <span class="tag s">Sugestão</span></h2><p>Ele organiza a conta. Os números de custo são seus.</p><pre id="p15">Me ajude a calcular o preço de venda de [produto]. Custos de ingredientes/material por unidade: [liste]. Embalagem: R$ [valor]. Quanto tempo leva para fazer: [tempo]. Quanto quero ganhar por hora: R$ [valor]. Taxas (cartão, app): [%]. Monte a conta passo a passo e me mostre o preço mínimo e um preço sugerido.</pre><button class="copy" data-p="15">Copiar prompt</button></section>
+
+  <h3>5 regras antes de delegar</h3>
+  <ul class="rules">
+    <li><b>Peça fonte sempre.</b> No teste, o Muse acertou os dados, mas também errou uma conclusão e depois se corrigiu. Número sem fonte, não use.</li>
+    <li><b>Compra e envio, só com a sua revisão.</b> Ele pede aprovação antes de ações importantes. Leia antes de aprovar.</li>
+    <li><b>Conecte só o necessário.</b> Antes de ligar e-mail ou outras contas, veja em Configurações → Permissões o que ele pode acessar.</li>
+    <li><b>Não cole dado sensível de cliente.</b> CPF, endereço completo e dados de cartão ficam fora do prompt.</li>
+    <li><b>Ele organiza, você decide.</b> Preço, fornecedor e resposta ao cliente continuam sendo decisão sua.</li>
+  </ul>
+
+  <section class="cta">
+    <h3>O que o Muse não faz por você</h3>
+    <p>Ele ajuda na sua rotina. Mas pedido, estoque, agenda e cliente do dia a dia precisam de um sistema que trabalhe para o seu negócio, todo dia, mesmo quando você não pede. Se o seu negócio já passou da fase da planilha, vamos conversar.</p>
+    <a class="btn js-wa" data-wa="prompts-cta" href="https://wa.me/5511962528030">Chamar no WhatsApp</a><a class="btn ghost" href="/guia">Ver o guia dos 5 sinais</a>
+    <small>Bruno Moreno Nobre · sites e sistemas sob medida · Taboão da Serra, Embu das Artes e São Paulo · O Muse é um produto da Meta. Este material é independente.</small>
+  </section>
+</main>
+
+<footer><div class="wrap">© brunomoreno.dev · <a href="/">brunomorenodev.com.br</a> · <a href="https://instagram.com/brunomoreno.dev">@brunomoreno.dev</a> · <a href="/privacidade">Privacidade</a></div></footer>
+<script src="assets/config.js?v=4"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js" defer></script>
+<script>
+{
+  const C = window.SITE_CONFIG || {};
+  const wa = "https://wa.me/" + String(C.WHATSAPP || "5511962528030").replace(/\D/g,"") + "?text=" + encodeURIComponent("Olá, Bruno! Vi os prompts do Muse e quero conversar sobre o meu negócio.");
+  const isTouch = window.matchMedia("(pointer: coarse)").matches;
+  document.querySelectorAll(".js-wa").forEach(a => { a.href = wa; if (!isTouch){ a.target = "_blank"; a.rel = "noopener"; } });
+  let track = () => {};
+  function copyText(t, btn, label){
+    const done = () => { btn.classList.add("ok"); btn.textContent = "Copiado ✓"; setTimeout(() => { btn.classList.remove("ok"); btn.textContent = label; }, 1800); };
+    if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(t).then(done, () => fallback(t, done)); else fallback(t, done);
+  }
+  function fallback(t, done){ const ta = document.createElement("textarea"); ta.value = t; ta.style.position = "fixed"; ta.style.opacity = "0"; document.body.appendChild(ta); ta.select(); try{ document.execCommand("copy"); done(); }catch(e){} ta.remove(); }
+  document.querySelectorAll(".copy").forEach(b => b.addEventListener("click", () => {
+    if (b.dataset.code){ copyText("BOWBX5", b, "Copiar código"); track("code_copy", "prompts-muse"); return; }
+    copyText(document.getElementById("p" + b.dataset.p).textContent, b, "Copiar prompt"); track("prompt_copy", "prompts-muse:" + b.dataset.p);
+  }));
+  window.addEventListener("load", () => {
+    let noTrack = false;
+    try{ noTrack = localStorage.getItem("bm_notrack") === "1"; }catch(e){}
+    const sb = (C.SUPABASE_URL && C.SUPABASE_ANON_KEY && window.supabase) ? window.supabase.createClient(C.SUPABASE_URL, C.SUPABASE_ANON_KEY) : null;
+    const device = window.matchMedia("(max-width: 820px)").matches ? "celular" : "computador";
+    const source = (() => {
+      const q = new URLSearchParams(location.search).get("utm_source");
+      if (q) return q.toLowerCase().slice(0, 40);
+      if (/Instagram/i.test(navigator.userAgent)) return "instagram";
+      try{ return document.referrer ? new URL(document.referrer).hostname.replace(/^www\./,"") : "direto"; }catch(e){ return "direto"; }
+    })();
+    track = (type, slug) => { if (!sb || noTrack) return; try{ sb.from("events").insert({ type, slug: slug || null, source, device }).then(() => {}, () => {}); }catch(e){} };
+    track("page_view", "prompts-muse");
+    document.querySelectorAll(".js-wa").forEach(a => a.addEventListener("click", () => track("whatsapp_click", a.dataset.wa)));
+  });
+}
+</script>
+</body>
+</html>
